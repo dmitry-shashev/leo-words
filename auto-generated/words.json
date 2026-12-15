@@ -1,5 +1,95 @@
 [
   {
+    "id": 460341,
+    "combinedTranslation": "не относящийся к делу вопрос",
+    "wordValue": "moot point",
+    "transcription": "mˈuːt pˈɔɪːnt",
+    "created": 1797334570,
+    "added": 1797323877,
+    "picture": "https://images.pexels.com/photos/14941846/pexels-photo-14941846.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "pronunciation": "https://audiocdn.lingualeo.com/v2/3/bW9vdCBwb2ludA==6000bcb3.mp3"
+  },
+  {
+    "id": 1092785137,
+    "combinedTranslation": "временная мера",
+    "wordValue": "a stop-gap measure",
+    "transcription": "eɪ stˈɒp gˈæp ˈmɛʒər",
+    "created": 1797334541,
+    "added": 1797323877,
+    "picture": "https://images.pexels.com/photos/19667586/pexels-photo-19667586.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "pronunciation": "https://audiocdn.lingualeo.com/v2/3/YSBzdG9wLWdhcCBtZWFzdXJle353df3a.mp3"
+  },
+  {
+    "id": 1299922366,
+    "combinedTranslation": "предрешённый исход",
+    "wordValue": "a forgone conclusion",
+    "transcription": "eɪ fɔːgˈɒn kənˈkluʒən",
+    "created": 1797334513,
+    "added": 1797323877,
+    "picture": "https://images.pexels.com/photos/31984643/pexels-photo-31984643.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "pronunciation": "https://audiocdn.lingualeo.com/v2/3/YSBmb3Jnb25lIGNvbmNsdXNpb24=a114db49.mp3"
+  },
+  {
+    "id": 1901674258,
+    "combinedTranslation": "предварительная встреча",
+    "wordValue": "a tentative appointment",
+    "transcription": "eɪ tˈentətɪv əˈpɔɪntmənt",
+    "created": 1797334486,
+    "added": 1797323877,
+    "picture": "https://images.pexels.com/photos/9810172/pexels-photo-9810172.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "pronunciation": "https://audiocdn.lingualeo.com/v2/3/YSB0ZW50YXRpdmUgYXBwb2ludG1lbnQ=f7ba2119.mp3"
+  },
+  {
+    "id": 20675,
+    "combinedTranslation": "наполнять, пропитывать",
+    "wordValue": "imbue",
+    "transcription": "ɪmˈbjuː",
+    "created": 1797334455,
+    "added": 1797323877,
+    "picture": "https://images.pexels.com/photos/36696343/pexels-photo-36696343.png?auto=compress&cs=tinysrgb&h=350",
+    "pronunciation": "https://audiocdn.lingualeo.com/v2/3/aW1idWU=50b54e19.mp3"
+  },
+  {
+    "id": 10591,
+    "combinedTranslation": "отбраковывать",
+    "wordValue": "cull",
+    "transcription": "kʌl",
+    "created": 1797334407,
+    "added": 1797323877,
+    "picture": "https://images.pexels.com/photos/8568534/pexels-photo-8568534.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "pronunciation": "https://audiocdn.lingualeo.com/v2/3/Y3VsbA==cb6ddb72.mp3"
+  },
+  {
+    "id": 3717226,
+    "combinedTranslation": "сойти с ума, чокнуться, снести крышу",
+    "wordValue": "screw loose",
+    "transcription": "skrˈuː lˈuːs",
+    "created": 1797334371,
+    "added": 1797323877,
+    "picture": "https://images.pexels.com/photos/26856081/pexels-photo-26856081.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "pronunciation": "https://audiocdn.lingualeo.com/v2/3/c2NyZXcgbG9vc2U=450ed56e.mp3"
+  },
+  {
+    "id": 46637,
+    "combinedTranslation": "одеколон",
+    "wordValue": "cologne",
+    "transcription": "kəˈloʊn",
+    "created": 1797334318,
+    "added": 1797323877,
+    "picture": "https://images.pexels.com/photos/20314803/pexels-photo-20314803.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "pronunciation": "https://audiocdn.lingualeo.com/v2/3/Y29sb2duZQ==f44b13a8.mp3"
+  },
+  {
+    "id": 31713,
+    "combinedTranslation": "амер. избирательный или полицейский участок, округ",
+    "wordValue": "precinct",
+    "transcription": "prˈiːsɪŋkt",
+    "created": 1797334293,
+    "added": 1797323877,
+    "picture": "https://images.pexels.com/photos/35364684/pexels-photo-35364684.jpeg?auto=compress&cs=tinysrgb&h=350",
+    "pronunciation": "https://audiocdn.lingualeo.com/v2/3/cHJlY2luY3Q=044f8575.mp3"
+  },
+  {
     "id": 1117677596,
     "combinedTranslation": "отрастить яйца",
     "wordValue": "grow a set",
@@ -3791,7 +3881,7 @@
   },
   {
     "id": 4005,
-    "combinedTranslation": "подождать",
+    "combinedTranslation": "подожди; ожидать",
     "wordValue": "await",
     "transcription": "əwˈeɪːt",
     "created": 1737990262,
@@ -10266,7 +10356,7 @@
     "transcription": "bˈaʊː",
     "created": 1723476868,
     "added": 1726564642,
-    "picture": "https://contentcdn.lingualeo.com/uploads/picture/93253.png",
+    "picture": "https://contentcdn.lingualeo.com/uploads/picture/translation/1796559138387_f9a1e2b0ba66.jpg",
     "pronunciation": "https://audiocdn.lingualeo.com/v2/3/Ym91Z2g=67cb641e.mp3"
   },
   {
@@ -36426,7 +36516,7 @@
     "transcription": "dɪzmˈɪsɪv",
     "created": 1513555200,
     "added": 1726564642,
-    "picture": "https://contentcdn.lingualeo.com/uploads/picture/358313.png",
+    "picture": "https://contentcdn.lingualeo.com/uploads/picture/translation/1795768580256_d7d6dcb4a183.png",
     "pronunciation": "https://audiocdn.lingualeo.com/v2/3/ZGlzbWlzc2l2ZQ==f50fd6c3.mp3"
   },
   {
@@ -39231,12 +39321,12 @@
   },
   {
     "id": 356737,
-    "combinedTranslation": "склоняются к",
+    "combinedTranslation": "склоняться к ...; склоняются к",
     "wordValue": "lean towards",
     "transcription": "lˈiːn tuwˈɔːdz",
     "created": 1504915200,
     "added": 1726564642,
-    "picture": "https://img.freepik.com/free-vector/winner-people-composition-with-man-going-towards-his-aim-flat_1284-63669.jpg",
+    "picture": "https://contentcdn.lingualeo.com/uploads/picture/translation/1795768299990_a4be46c1904b.png",
     "pronunciation": "https://audiocdn.lingualeo.com/v2/3/bGVhbiB0b3dhcmRzd817fbea.mp3"
   },
   {
@@ -47156,7 +47246,7 @@
     "transcription": "səbˈskrɪpʃən",
     "created": 1478563200,
     "added": 1726564642,
-    "picture": "https://img.freepik.com/free-photo/hand-holding-smart-phone-typing-text-message-generated-by-ai_24640-91604.jpg",
+    "picture": "https://contentcdn.lingualeo.com/uploads/picture/translation/AZKLN7KWPMLBDUSEX47CDP3RQU_320.png",
     "pronunciation": "https://audiocdn.lingualeo.com/v2/3/c3Vic2NyaXB0aW9u814733e1.mp3"
   },
   {
@@ -47586,7 +47676,7 @@
     "transcription": "ˈrɪbən",
     "created": 1476835200,
     "added": 1726564642,
-    "picture": "https://contentcdn.lingualeo.com/uploads/picture/translation/GUVH2QBR6BZDXLD5SXI7PQDP4E_320.png",
+    "picture": "https://contentcdn.lingualeo.com/uploads/picture/translation/1796559082328_89b201bca9c1.jpg",
     "pronunciation": "https://audiocdn.lingualeo.com/v2/3/cmliYm9u6109863d.mp3"
   },
   {
@@ -64232,7 +64322,7 @@
   {
     "id": 174479,
     "combinedTranslation": "быть настороже; выходить (на какую-либо сторону), быть обращённым (куда-л.); быть настороже",
-    "wordValue": "look out",
+    "wordValue": "Look out!",
     "transcription": "lʊk aʊt",
     "created": 1453420800,
     "added": 1726564642,
@@ -64821,7 +64911,7 @@
   },
   {
     "id": 345426,
-    "combinedTranslation": "уходить",
+    "combinedTranslation": "уйти пешком; уходить",
     "wordValue": "walk away",
     "transcription": "wɔk əˈweɪ",
     "created": 1453420800,
@@ -86351,7 +86441,7 @@
   },
   {
     "id": 46852,
-    "combinedTranslation": "моросящий",
+    "combinedTranslation": "моросливый",
     "wordValue": "drizzly",
     "transcription": "ˈdrɪzli",
     "created": 1435190400,
@@ -91091,7 +91181,7 @@
   },
   {
     "id": 189445,
-    "combinedTranslation": "к этому времени",
+    "combinedTranslation": "к тому времени; к этому времени",
     "wordValue": "by the time",
     "transcription": "baɪ ðə taɪm",
     "created": 1435190400,
@@ -100886,7 +100976,7 @@
     "transcription": "ˈprɛzənt",
     "created": 1433721600,
     "added": 1726564642,
-    "picture": "https://contentcdn.lingualeo.com/uploads/picture/3541975.png",
+    "picture": "https://contentcdn.lingualeo.com/uploads/picture/translation/1796559094847_fd493dea5282.jpg",
     "pronunciation": "https://audiocdn.lingualeo.com/v2/3/cHJlc2VudA==57bccf5a.mp3"
   },
   {
